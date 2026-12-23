@@ -47,17 +47,16 @@ M.Sc. AI/ML, CHRIST University. Presented AgriCLIP-CNN at ICAI.
 <tr>
 <td width="33%" valign="top" align="center">
 <a href="https://github.com/siv3sh/Multi-Agent-Attrition-System">
-<img src="https://socialify.git.ci/siv3sh/Multi-Agent-Attrition-System/image?font=Inter&language=1&name=1&owner=0&pattern=Solid&stargazers=1&theme=Tokyonight" alt="Multi-Agent Attrition System" width="100%" />
+<img src="https://socialify.git.ci/siv3sh/Multi-Agent-Attrition-System/image?font=Inter&language=1&name=1&owner=0&pattern=Solid&stargazers=1&theme=Tokyonight" alt="Employee Attrition Assistant" width="100%" />
 </a>
 <br/><br/>
-<strong>Multi-Agent Attrition System</strong>
+<strong>Employee Attrition Assistant</strong>
 <br/>
-<sub>Multi-agent attrition analysis with RAG over employee records</sub>
+<sub>RAG assistant for employee attrition questions, running on local LLMs</sub>
 <br/><br/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" alt="FAISS" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square" alt="Ollama" />
 <br/><br/>
 <a href="https://github.com/siv3sh/Multi-Agent-Attrition-System">View repo →</a>
 </td>
