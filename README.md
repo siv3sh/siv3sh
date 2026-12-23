@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,14,30&text=Sivesh%20PB&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Junior%20AI%20Engineer%20%C2%B7%20Ideaelan&descSize=15&descAlignY=62&animation=fadeIn" width="100%" alt="Sivesh PB — Junior AI Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,14,30&text=Sivesh%20PB&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Idea%20Elan&descSize=15&descAlignY=62&animation=fadeIn" width="100%" alt="Sivesh PB, AI Engineer" />
 </div>
 
 <p align="center">
@@ -22,11 +22,11 @@
 
 **Hello — I'm Sivesh PB.**
 
-Junior AI Engineer at Ideaelan (remote, Kerala). I ship RAG pipelines, multi-agent systems, and LLM automation into production — not demos.
+AI Engineer at Idea Elan. I build RAG and LLM features that hold up in production.
 
-Right now that means AI ticket automation on Infinity X (LLM triage, auto-close, reply suggestions) and ownership of the Azure Cosmos DB–backed platform underneath it.
+Right now I work on AI reply suggestions and email automation for a support ticket platform.
 
-M.Sc. AI/ML at CHRIST University. Presented AgriCLIP-CNN at ICAI.
+M.Sc. AI/ML, CHRIST University. Presented AgriCLIP-CNN at ICAI.
 
 </td>
 </tr>
@@ -36,8 +36,8 @@ M.Sc. AI/ML at CHRIST University. Presented AgriCLIP-CNN at ICAI.
 
 <h2 align="center">Currently</h2>
 
-- Shipping AI ticket automation on Infinity X at Ideaelan — LLM triage, related-ticket detection, auto-close, reply suggestions — Aug 2026
-- Owning Azure Cosmos DB–backed platform architecture (APIs, backend services, integrations) — Jan 2025–Present
+- Building Claude-based reply suggestions for support agents
+- Building the pipeline that turns customer emails into tickets
 
 ---
 
