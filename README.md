@@ -1,129 +1,53 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,14,30&text=Sivesh%20PB&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Idea%20Elan&descSize=15&descAlignY=62&animation=fadeIn" width="100%" alt="Sivesh PB, AI Engineer" />
-</div>
+<a href="https://www.sivesh-pb.com"><img src="./assets/banner.svg" width="100%" alt="Sivesh PB, AI Engineer at Idea Elan. I build RAG and LLM features that hold up in production." /></a>
 
 <p align="center">
-  <a href="https://www.sivesh-pb.com"><img src="https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=Google-Chrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/siv3sh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:hello@sivesh-pb.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="mailto:sivesh.p@ideaelan.com"><img src="https://img.shields.io/badge/Work-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Work email" /></a>
+  <a href="https://www.sivesh-pb.com"><img src="https://img.shields.io/badge/Portfolio-13315C?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/siv3sh/"><img src="https://img.shields.io/badge/LinkedIn-13315C?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@sivesh.pb"><img src="https://img.shields.io/badge/Medium-13315C?style=for-the-badge" alt="Medium" /></a>
+  <a href="mailto:hello@sivesh-pb.com"><img src="https://img.shields.io/badge/Email_me-1F7A5C?style=for-the-badge" alt="Email me" /></a>
 </p>
 
----
+Most AI demos work. Then real users arrive, and the answers get confidently wrong. I work on the part in between: retrieval, data pipelines and the checks around the model.
 
-<h2 align="center">About Me</h2>
+- **Now:** AI reply suggestions with Claude, and the pipeline that turns customer emails into tickets, for a support platform at Idea Elan
+- **Result I'm proud of:** about 35% better retrieval accuracy in one RAG project by fixing chunking, with no change to the LLM
+- **Background:** M.Sc. AI/ML, CHRIST University. Presented AgriCLIP-CNN at ICAI
+
+## Selected work
 
 <table>
 <tr>
-<td width="280" align="center" valign="top">
-  <img src="https://avatars.githubusercontent.com/u/135200528?v=4" width="220" alt="Sivesh PB" />
+<td width="50%" valign="top">
+<h3><a href="https://github.com/siv3sh/Multilingual_document_Reader">Multilingual Document Q&amp;A</a></h3>
+<p>Ask questions about PDFs, scans and images in Malayalam, Tamil, Telugu, Kannada, Tulu or English, and see the source text behind each answer.</p>
+<p><code>RAG</code> <code>Qdrant</code> <code>Reranking</code> <code>OCR</code> <code>Gemini</code></p>
 </td>
-<td valign="top">
-
-**Hello — I'm Sivesh PB.**
-
-AI Engineer at Idea Elan. I build RAG and LLM features that hold up in production.
-
-Right now I work on AI reply suggestions and email automation for a support ticket platform.
-
-M.Sc. AI/ML, CHRIST University. Presented AgriCLIP-CNN at ICAI.
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/siv3sh/apiwi-env">API Workflow Integrity</a></h3>
+<p>A test environment with 50 tasks that checks whether an LLM really completed a multi-step API workflow, using server logs instead of the model's own word.</p>
+<p><code>LLM evaluation</code> <code>RL environment</code> <code>Agents</code> <code>Python</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/siv3sh/LeadScore_India">LeadScore India</a></h3>
+<p>Upload a list of sales leads and get each one scored from 0 to 100. If there's too little data to predict from, it says so.</p>
+<p><code>Machine learning</code> <code>React</code> <code>TypeScript</code> <code>Supabase</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/siv3sh/pro_kerala">Who Is Responsible</a></h3>
+<p>A mobile app that shows which government bodies and officials are responsible for your location in Kerala, and lets people report civic issues.</p>
+<p><code>FastAPI</code> <code>PostGIS</code> <code>Expo</code> <code>Docker</code></p>
 </td>
 </tr>
 </table>
 
----
+## Tools I use
 
-<h2 align="center">Currently</h2>
+- **LLM and RAG:** Claude, Gemini, LangChain, LangGraph, Ollama, Qdrant, ChromaDB, FAISS
+- **Backend:** Python, FastAPI, Flask, Node.js, PostgreSQL, MongoDB
+- **Cloud and delivery:** Azure, Docker, Git, Linux
 
-- Building Claude-based reply suggestions for support agents
-- Building the pipeline that turns customer emails into tickets
+## Let's talk
 
----
-
-<h2 align="center">🚀 Featured Work</h2>
-
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-<a href="https://github.com/siv3sh/Multi-Agent-Attrition-System">
-<img src="https://socialify.git.ci/siv3sh/Multi-Agent-Attrition-System/image?font=Inter&language=1&name=1&owner=0&pattern=Solid&stargazers=1&theme=Tokyonight" alt="Employee Attrition Assistant" width="100%" />
-</a>
-<br/><br/>
-<strong>Employee Attrition Assistant</strong>
-<br/>
-<sub>RAG assistant for employee attrition questions, running on local LLMs</sub>
-<br/><br/>
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" alt="FAISS" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square" alt="Ollama" />
-<br/><br/>
-<a href="https://github.com/siv3sh/Multi-Agent-Attrition-System">View repo →</a>
-</td>
-<td width="33%" valign="top" align="center">
-<a href="https://github.com/siv3sh/Christ-Career---Placements">
-<img src="https://socialify.git.ci/siv3sh/Christ-Career---Placements/image?font=Inter&language=1&name=1&owner=0&pattern=Solid&stargazers=1&theme=Tokyonight" alt="Career Placement Assistant" width="100%" />
-</a>
-<br/><br/>
-<strong>Career Placement Assistant</strong>
-<br/>
-<sub>RAG assistant over 3,000+ university placement records</sub>
-<br/><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq" />
-<img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square" alt="ChromaDB" />
-<br/><br/>
-<a href="https://github.com/siv3sh/Christ-Career---Placements">View repo →</a>
-</td>
-<td width="33%" valign="top" align="center">
-<a href="https://github.com/siv3sh/Mental-Health-Reddit-Sentiment-Dashboard">
-<img src="https://socialify.git.ci/siv3sh/Mental-Health-Reddit-Sentiment-Dashboard/image?font=Inter&language=1&name=1&owner=0&pattern=Solid&stargazers=1&theme=Tokyonight" alt="Mental Health Risk Detection Agent" width="100%" />
-</a>
-<br/><br/>
-<strong>Mental Health Risk Agent</strong>
-<br/>
-<sub>RoBERTa risk/sentiment + local Mistral replies via Ollama</sub>
-<br/><br/>
-<img src="https://img.shields.io/badge/RoBERTa-FF6F00?style=flat-square&logo=huggingface&logoColor=white" alt="RoBERTa" />
-<img src="https://img.shields.io/badge/Mistral-FF7000?style=flat-square" alt="Mistral" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square" alt="Ollama" />
-<br/><br/>
-<a href="https://github.com/siv3sh/Mental-Health-Reddit-Sentiment-Dashboard">View repo →</a>
-</td>
-</tr>
-</table>
-
-<h2 align="center">🛠️ Technologies</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,docker,mongodb,azure,git,linux,postgres,nodejs" alt="Tech stack icons" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Cosmos%20DB-0078D4?style=for-the-badge&logo=azurecosmosdb&logoColor=white" alt="Cosmos DB" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logo=databricks&logoColor=white" alt="ChromaDB" />
-</p>
-
----
-
-<h2 align="center">Statistics</h2>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siv3sh&theme=github_dark" alt="GitHub stats" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=siv3sh&theme=github_dark" alt="Repos per language" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=siv3sh&theme=github_dark" alt="Productive time" height="165" />
-</p>
-
----
-
-<h2 align="center">Sivesh's Contribution Graph</h2>
-
-<p align="center">
-  <img src="https://activity-graph.vercel.app/graph?username=siv3sh&bg_color=000000&color=bebebe&line=ffffff&point=ffffff&area=true&hide_border=true" width="100%" alt="Sivesh's Contribution Graph" />
-</p>
-
+Building something with RAG or LLMs, or stuck on answers that are almost right? [Email me](mailto:hello@sivesh-pb.com) or [message me on LinkedIn](https://www.linkedin.com/in/siv3sh/).
