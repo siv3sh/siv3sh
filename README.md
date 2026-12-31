@@ -1,7 +1,8 @@
-<a href="https://www.sivesh-pb.com"><img src="./assets/banner.svg" width="100%" alt="Sivesh PB, AI Engineer at Idea Elan. I build RAG and LLM features that hold up in production." /></a>
+<a href="https://sivesh-pb.com"><img src="./assets/banner.svg" width="100%" alt="Sivesh PB, AI Engineer at Idea Elan. I build RAG and LLM features that hold up in production." /></a>
 
 <p align="center">
-  <a href="https://www.sivesh-pb.com"><img src="https://img.shields.io/badge/Portfolio-13315C?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://sivesh-pb.com"><img src="https://img.shields.io/badge/Portfolio-13315C?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://nuential.com"><img src="https://img.shields.io/badge/Nuential-13315C?style=for-the-badge" alt="Nuential" /></a>
   <a href="https://www.linkedin.com/in/siv3sh/"><img src="https://img.shields.io/badge/LinkedIn-13315C?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://medium.com/@sivesh.pb"><img src="https://img.shields.io/badge/Medium-13315C?style=for-the-badge" alt="Medium" /></a>
   <a href="mailto:hello@sivesh-pb.com"><img src="https://img.shields.io/badge/Email_me-1F7A5C?style=for-the-badge" alt="Email me" /></a>
@@ -31,8 +32,9 @@ Most AI demos work. Then real users arrive, and the answers get confidently wron
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/siv3sh/LeadScore_India">LeadScore India</a></h3>
-<p>Upload a list of sales leads and get each one scored from 0 to 100. If there's too little data to predict from, it says so.</p>
-<p><code>Machine learning</code> <code>React</code> <code>TypeScript</code> <code>Supabase</code></p>
+<p>Turns a small business's enquiries from Excel or Google Sheets into a daily list of who to message, with a reason for each person.</p>
+<p><a href="https://sivesh-pb.com/work/leadscore">Case study</a> · <a href="https://leadscore.nuential.com">Live app</a></p>
+<p><code>Machine learning</code> <code>TypeScript</code> <code>React</code> <code>Hono</code> <code>MongoDB</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/siv3sh/pro_kerala">Who Is Responsible</a></h3>
@@ -41,6 +43,10 @@ Most AI demos work. Then real users arrive, and the answers get confidently wron
 </td>
 </tr>
 </table>
+
+**Also live:** Tally turns SMS alerts from seven Indian banks into an expense tracker. [Read the case study](https://sivesh-pb.com/work/tally) or [open the app](https://tally.nuential.com).
+
+LeadScore and Tally are products of [Nuential](https://nuential.com), my product engineering studio.
 
 ## Tools I use
 
